@@ -14,8 +14,8 @@ export function Footer() {
                 <Paintbrush className="text-white h-4 w-4" />
               </div>
               <div className="flex flex-col leading-none items-center">
-                <span className="text-white font-black text-lg tracking-tight">NAZYN</span>
-                <span className="text-white/70 text-[6px] italic font-light tracking-[0.2em] uppercase">Advertising</span>
+                <span className="text-white font-black text-xl tracking-tight">NAZYN</span>
+                <span className="text-white/70 text-[8px] italic font-light tracking-[0.2em] uppercase">Advertising</span>
               </div>
             </Link>
             <p className="text-white/50 text-sm leading-relaxed mb-6">

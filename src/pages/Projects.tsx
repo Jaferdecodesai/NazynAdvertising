@@ -40,7 +40,7 @@ export function Projects() {
             className="flex items-center gap-2 mb-12"
           >
             <h1 className="text-4xl md:text-5xl font-black text-white tracking-tighter">
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-700 to-orange-900">projects</span>.
+              <span className="text-transparent bg-clip-text bg-gradient-to-r bg-yellow-400">projects</span>.
             </h1>
             <div className="h-2 w-2 bg-yellow-400 rounded-full mt-4"></div>
             <div className="flex-grow h-1 bg-yellow-400 ml-4 mt-2 rounded-full max-w-md"></div>

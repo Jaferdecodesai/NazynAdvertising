@@ -6,17 +6,17 @@ export function Home() {
       {/* Hero Section */}
       <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden hero-mesh">
         <div className="max-w-5xl mx-auto px-6 py-24 text-center relative z-10">
-          <h1 className="text-5xl md:text-7xl font-black text-white leading-tight mb-8 tracking-tighter">
+          <h1 className="text-4xl md:text-6xl font-black text-white leading-tight tracking-tighter">
             <span className="block text-white font-bold">Every signage solution,</span>
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-600 font-bold text-6xl md:text-8xl mt-2">One Partner.</span>
+            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-900 font-bold text-5xl md:text-7xl mt-2">One Partner.</span>
           </h1>
-          <p className="text-white text-xl md:text-2xl font-medium mb-8">
-            UAE's all-in-one signage partner for <span className="font-bold text-white">Property Developers and Builders</span>
+          <p className="text-slate-300 text-lg md:text-xl leading-relaxed">
+            UAE's all-in-one signage partner for <span className="font-bold text-slate-300">Property Developers and Builders</span>
           </p>
           <div className="max-w-5xl mx-auto space-y-6">
             <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
-              From site hoardings to door name plates we handle your complete advertising and signage scope under one contract <br className="hidden md:block" />
-              so you can focus on Building & not Managing Vendors
+              From Site Hoardings to Door Nameplates, we take care of your entire advertising & signage needs<br className="hidden md:block"/>
+              so you can focus on <span className="font-bold text-white">Building & not Managing Vendors</span>
             </p>
             <div className="pt-8">
               <button className="bg-bright-indigo-500 hover:bg-bright-indigo-500/90 text-white px-10 py-5 rounded-xl font-black text-lg tracking-wider transition-all shadow-2xl hover:translate-y-[-2px] active:translate-y-[1px]">
