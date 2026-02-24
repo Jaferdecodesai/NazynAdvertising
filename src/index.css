@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Nazign Custom Palette */
+  --color-midnight-blue-950: #0c0c18;
+  --color-midnight-blue-900: #0b092a;
+  --color-midnight-blue-800: #161254;
+  
+  --color-vivid-royal-800: #161155;
+  --color-vivid-royal-700: #211a7f;
+  --color-vivid-royal-600: #2c23a9;
+  
+  --color-bright-indigo-600: #3929a3;
+  --color-bright-indigo-500: #4733cc;
+  --color-bright-indigo-400: #6366f1; /* Approximate lighter shade */
+
+  --color-slate-blue-700: #3f2178;
+  --color-slate-blue-600: #552ca0;
+  --color-slate-blue-500: #6a37c8;
+  --color-slate-blue-300: #a587de;
+  --color-slate-blue-200: #c3afe9;
+  --color-slate-blue-100: #e1d7f4;
+
+  --color-amethyst-smoke-600: #7d4686;
+  --color-amethyst-smoke-500: #9c58a7;
+  --color-amethyst-smoke-400: #b079b9;
+  --color-amethyst-smoke-300: #c49bca;
+  --color-amethyst-smoke-100: #ebdeed;
+
+  --color-old-rose-500: #bb4454;
+  --color-old-rose-400: #c96976;
+  --color-old-rose-300: #d68f98;
+  --color-old-rose-100: #f1dadd;
+
+  --color-almond-silk-500: #ea917b; /* Using 300 value as base for gradient fill */
+  --color-almond-silk-400: #e26d50;
+  --color-almond-silk-300: #ea917b;
+  --color-almond-silk-200: #f1b6a7;
+  --color-almond-silk-100: #f8dad3;
+
+  --color-seashell-400: #d6705c;
+  --color-seashell-100: #f5dbd6;
+  --color-seashell-50: #faedeb;
+  
+  --color-white-50: #eeeef6;
+  --color-white-300: #9999cc;
+}
+
+.hero-mesh {
+  background-color: #0b092a;
+  background-image: 
+      radial-gradient(at 0% 0%, #161155 0px, transparent 50%),
+      radial-gradient(at 50% 0%, #3929a3 0px, transparent 50%),
+      radial-gradient(at 100% 0%, #6a37c8 0px, transparent 50%),
+      radial-gradient(at 0% 100%, #b079b9 0px, transparent 50%),
+      radial-gradient(at 100% 100%, #ea917b 0px, transparent 50%);
+}
+
+.struggle-mesh {
+  background-color: #eeeef6;
+  background-image: 
+      radial-gradient(at 10% 20%, #faedeb 0px, transparent 50%),
+      radial-gradient(at 80% 0%, #f8dad3 0px, transparent 50%),
+      radial-gradient(at 0% 50%, #f1dadd 0px, transparent 50%),
+      radial-gradient(at 50% 50%, #ebdeed 0px, transparent 50%),
+      radial-gradient(at 100% 100%, #e1d7f4 0px, transparent 50%);
+}
+
+.text-gradient-almond {
+  background: linear-gradient(to right, #ffd89b, #191919);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-midnight-blue-950);
+  color: white;
+  overflow-x: hidden;
+}
