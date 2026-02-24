@@ -29,7 +29,7 @@ export function Careers() {
               Join Our Team
             </span>
             <h1 className="text-5xl md:text-7xl font-black text-white mb-8 leading-tight">
-              Build Your Career<br />at NAZYN.
+              Build Your Career<br />at <span className="font-black tracking-tight text-indigo-600">NAZYN</span>
             </h1>
             <p className="text-xl text-white/80 font-light max-w-2xl mx-auto leading-relaxed">
               We are always looking for talented individuals to join our team. Apply below to be considered for future openings.

@@ -54,7 +54,7 @@ export function AboutUs() {
       <section className="bg-gradient-to-b from-purple-700 to-pink-400 py-32 px-6">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-20">
-            <h2 className="text-slate-900 text-4xl md:text-5xl font-black tracking-tighter mb-4">Our Unfair Advantages</h2>
+            <h2 className="text-white text-4xl md:text-5xl font-black tracking-tighter mb-4">Our Unfair Advantages</h2>
             <div className="w-24 h-1.5 bg-bright-indigo-500 mx-auto rounded-full"></div>
           </div>
           <div className="grid md:grid-cols-3 gap-10">

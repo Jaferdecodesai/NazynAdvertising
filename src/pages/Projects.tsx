@@ -38,6 +38,7 @@ export function Projects() {
               <span className="text-transparent bg-clip-text bg-gradient-to-r bg-yellow-400">projects</span>.
             </h1>
              <div className="flex-grow h-1 bg-yellow-400 ml-4 mt-2 rounded-full max-w-md"></div>
+             <br />
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             {projectImages.map((src, index) => (
               <motion.div 
