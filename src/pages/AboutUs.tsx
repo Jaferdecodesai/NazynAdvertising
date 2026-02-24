@@ -1,4 +1,5 @@
 import React from 'react';
+import { UserCheck, Shield, Zap } from 'lucide-react';
 
 export function AboutUs() {
   return (
@@ -20,7 +21,7 @@ export function AboutUs() {
         ></div>
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#08061d]/50 to-[#08061d]"></div>
         <div className="relative max-w-7xl mx-auto px-6 text-center">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#4733cc]/20 border border-[#4733cc]/30 text-[#4733cc] text-xs font-bold uppercase tracking-widest mb-8">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#4733cc]/20 border border-[#4733cc]/30 text-white text-xs font-bold uppercase tracking-widest mb-8">
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#4733cc] opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#4733cc]"></span>
@@ -50,7 +51,7 @@ export function AboutUs() {
       </section>
 
            {/* Center Section: Our Unfair Advantages */}
-      <section className="bg-gradient-to-b from-indigo-100 via-purple-100 to-pink-100 py-32 px-6">
+      <section className="bg-gradient-to-b from-purple-700 to-pink-400 py-32 px-6">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-20">
             <h2 className="text-slate-900 text-4xl md:text-5xl font-black tracking-tighter mb-4">Our Unfair Advantages</h2>
@@ -61,33 +62,36 @@ export function AboutUs() {
             <div className="bg-slate-900 backdrop-blur-lg p-10 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-white/10 flex flex-col items-center text-center transform hover:scale-[1.02] transition-transform duration-300">
               <div className="relative mb-6">
                 <div className="w-16 h-16 bg-indigo-600 rounded-xl flex items-center justify-center shadow-lg shadow-indigo-600/20 relative z-10">
-                  <span className="material-symbols-outlined text-3xl font-bold text-white">Our Unfair Advantages</span>
+                  <UserCheck className="text-white w-8 h-8" />
                 </div>
               </div>
+              <h3 className="text-xl font-black text-white mb-4">Single-Vendor Convenience</h3>
               <p className="text-slate-300 leading-relaxed">
-                One dedicated Project Manager, one LPO for your entire branding lifecycle, reducing administrative overhead by up to 40%.
+               One dedicated Project Manager, one LPO for your entire branding lifecycle, reducing administrative overhead by up to 40%.
               </p>
             </div>
             {/* Card 2 */}
             <div className="bg-slate-900 backdrop-blur-lg p-10 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-white/10 flex flex-col items-center text-center transform hover:scale-[1.02] transition-transform duration-300">
               <div className="relative mb-6">
                 <div className="w-16 h-16 bg-indigo-600 rounded-xl flex items-center justify-center shadow-lg shadow-indigo-600/20 relative z-10">
-                  <span className="material-symbols-outlined text-3xl font-bold text-white">Uncompromising Durability</span>
+                  <Shield className="text-white w-8 h-8" />
                 </div>
               </div>
+              <h3 className="text-xl font-black text-white mb-4">Uncompromising Durability</h3>
               <p className="text-slate-300 leading-relaxed">
-                We use premium grade-materials that resist UV degradation and extreme heat, engineered specifically for the harsh UAE climate.
+               Premium materials engineered specifically to withstand the harsh UAE climate, intense sun, and coastal humidity.
               </p>
             </div>
             {/* Card 3 */}
             <div className="bg-slate-900 backdrop-blur-lg p-10 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-white/10 flex flex-col items-center text-center transform hover:scale-[1.02] transition-transform duration-300">
               <div className="relative mb-6">
                 <div className="w-16 h-16 bg-indigo-600 rounded-xl flex items-center justify-center shadow-lg shadow-indigo-600/20 relative z-10">
-                  <span className="material-symbols-outlined text-3xl font-bold text-white">Fast Approvals</span>
+                  <Zap className="text-white w-8 h-8" />
                 </div>
               </div>
+              <h3 className="text-xl font-black text-white mb-4">Speed & Regulatory Agility</h3>
               <p className="text-slate-300 leading-relaxed">
-                Local manufacturing paired with deep knowledge of UAE building codes and municipal permits, we fast-track approvals that would stall international competitors.
+               Fast-tracked manufacturing in our UAE facilities. Deep knowledge of Dubai building codes ensures zero inspection failures.
               </p>
             </div>
           </div>

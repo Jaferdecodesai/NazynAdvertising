@@ -15,77 +15,57 @@ export function Services() {
   const phases = [
     {
       phase: "Phase 1",
-      title: "Pre-Construction & Project Launch",
+      title: "Pre-Construction",
       items: [
         "Project launch billboards",
         "Fence graphics with building visuals",
-        "Developer + contractor project information board",
-        "Temporary site office branding",
+        "Developer project information board",
         "Municipality approval boards",
-        "Consultant / contractor display panels",
         "Building permit boards"
       ]
     },
     {
       phase: "Phase 2",
-      title: "Active Construction Stage",
+      title: "Active Construction",
       items: [
         "PPE requirement boards",
-        "Danger / warning signs",
+        "Warning signs",
         "Fire extinguisher markers",
-        "Emergency exits",
-        "Assembly point signage",
-        "Wayfinding signages",
-        "Temporary floor numbers",
+        "Assembly point & Wayfinding signage",
         "Lift lobby direction boards",
-        "Staircase ID signs",
         "Material storage labels"
       ]
     },
     {
       phase: "Phase 3",
       title: "Interior Fit-Out",
-      subtitle: "Core Building Identity",
       items: [
         "Main lobby building name signage",
-        "Floor directories",
+        "Floor directories & Room numbers",
         "Lift lobby panels",
         "Staircase floor numbers",
-        "Unit Identification signages",
-        "Apartment / office door plates",
-        "Room numbers"
-      ],
-      materials: [
-        "Acrylic + UV print",
-        "Stainless steel etched plates",
-        "Backlit acrylic",
-        "Laser-cut aluminum"
+        "Apartment/Office door plates"
       ]
     },
     {
       phase: "Phase 4",
-      title: "External Branding + Illumination",
-      subtitle: "Exterior Identity",
+      title: "External Branding",
       items: [
         "Illuminated tower name",
-        "Podium directional boards",
         "Parking entrance signage",
         "Developer logo signage",
-        "Parking",
-        "Basement level numbers",
-        "Bay markings",
-        "Direction arrows"
+        "Parking & Basement level numbers",
+        "Bay markings & Direction arrows"
       ]
     },
     {
       phase: "Phase 5",
-      title: "Handover + Tenant Branding",
+      title: "Tenant Branding",
       items: [
         "Tenant door plates",
         "Reception logos",
-        "Glass frosting / vinyl",
+        "Glass frosting/vinyl",
         "Retail fascia signs",
-        "Final building directories"
       ]
     }
   ];

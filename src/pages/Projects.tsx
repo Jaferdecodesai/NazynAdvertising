@@ -34,26 +34,16 @@ export function Projects() {
         <MeshGradient colors={heroColors} className="absolute inset-0 h-full w-full opacity-60" />
         
         <div className="container mx-auto px-6 relative z-10">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="flex items-center gap-2 mb-12"
-          >
             <h1 className="text-4xl md:text-5xl font-black text-white tracking-tighter">
               <span className="text-transparent bg-clip-text bg-gradient-to-r bg-yellow-400">projects</span>.
             </h1>
-            <div className="h-2 w-2 bg-yellow-400 rounded-full mt-4"></div>
-            <div className="flex-grow h-1 bg-yellow-400 ml-4 mt-2 rounded-full max-w-md"></div>
-          </motion.div>
-
+             <div className="flex-grow h-1 bg-yellow-400 ml-4 mt-2 rounded-full max-w-md"></div>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
             {projectImages.map((src, index) => (
               <motion.div 
-                key={index}
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.05 }}
+                initial={{ opacity: 0, y: 30 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.7 }}
                 className="aspect-square overflow-hidden rounded-lg bg-white/5 border border-white/10 group cursor-pointer relative"
               >
                 <img 
