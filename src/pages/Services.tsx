@@ -76,7 +76,7 @@ export function Services() {
       <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden py-24">
         <MeshGradient colors={heroColors} className="absolute inset-0 h-full w-full opacity-60" />
         <div className="relative z-10 max-w-5xl px-6 text-center">
-          <h1 className="text-5xl md:text-7xl font-black text-white leading-tight tracking-tight mb-6">
+          <h1 className="text-3xl md:text-5xl font-black text-white leading-tight tracking-tight mb-6">
             <span className="block text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-blue-500 mb-2">End-to-End Signage solution,</span>
             <span className="block text-white">Phase-by-phase,</span>
             <span className="block text-white">from empty plot to handover</span>

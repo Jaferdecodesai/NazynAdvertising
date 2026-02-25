@@ -8,9 +8,9 @@ export function Home() {
       {/* Hero Section */}
       <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden hero-mesh">
         <div className="max-w-5xl mx-auto px-6 py-24 text-center relative z-10">
-          <h1 className="text-4xl md:text-6xl font-black text-white leading-tight tracking-tighter">
+          <h1 className="text-3xl md:text-5xl font-black text-white leading-tight tracking-tighter">
             <span className="block text-white font-bold">Every signage solution,</span>
-            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-900 font-bold text-5xl md:text-7xl mt-2">One Partner.</span>
+            <span className="block text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-orange-900 font-bold text-3xl md:text-5xl mt-2">One Partner.</span>
           </h1>
           <br />
           <p className="text-slate-300 text-lg md:text-xl leading-relaxed">
@@ -37,7 +37,7 @@ export function Home() {
       <section className="bg-gradient-to-b from-text-slate-900 via-purple-850 to-midnight-blue-800 py-32 px-6">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-20">
-            <h2 className="text-white text-4xl md:text-5xl font-black tracking-tighter mb-4">THE STRUGGLE</h2>
+            <h2 className="text-white text-3xl md:text-4xl font-black tracking-tighter mb-4">THE STRUGGLE</h2>
             <div className="w-24 h-1.5 bg-bright-indigo-500 mx-auto rounded-full"></div>
           </div>
           <div className="grid md:grid-cols-3 gap-10">
@@ -48,7 +48,7 @@ export function Home() {
                   <Clock className="text-white w-8 h-8" />
                 </div>
               </div>
-              <h3 className="text-2xl font-black text-white mb-4">Delays & Bottlenecks</h3>
+              <h3 className="text-xl font-black text-white mb-4">Delays</h3>
               <p className="text-slate-300 leading-relaxed">
                 Coordinating several signage vendors creates scheduling conflicts and missed deadlines.
               </p>
@@ -60,7 +60,7 @@ export function Home() {
                   <DollarSign className="text-white w-8 h-8" />
                 </div>
               </div>
-              <h3 className="text-2xl font-black text-white mb-4">Budget Overruns</h3>
+              <h3 className="text-xl font-black text-white mb-4">Budget Overruns</h3>
               <p className="text-slate-300 leading-relaxed">
                 Hidden costs and scattered invoices complicate tracking overall signage costs
               </p>
@@ -72,7 +72,7 @@ export function Home() {
                   <AlertTriangle className="text-white w-8 h-8" />
                 </div>
               </div>
-              <h3 className="text-2xl font-black text-white mb-4">Compliance Failures</h3>
+              <h3 className="text-xl font-black text-white mb-4">Compliance Issues</h3>
               <p className="text-slate-300 leading-relaxed">
                 Not meeting strict UAE regulations results in costly fines and project delays.
               </p>
@@ -84,9 +84,9 @@ export function Home() {
       {/* Call to Action */}
       <section className="bg-bright-indigo-500 py-20">
         <div className="max-w-4xl mx-auto px-6 text-center">
-          <h2 className="text-white text-3xl md:text-4xl font-black mb-8">Ready to consolidate your project's advertising?</h2>
-          <button className="bg-white text-bright-indigo-500 px-12 py-5 rounded-xl font-black text-lg tracking-wider hover:bg-slate-50 transition-colors shadow-xl">
-            REQUEST A CONSULTATION
+          <h2 className="text-white text-lg md:text-xl font-black mb-8">Ready to consolidate your project's advertising?</h2>
+          <button className="bg-white text-bright-indigo-500 px-6 py-2 rounded-xl font-black text-lg tracking-wider hover:bg-slate-50 transition-colors shadow-xl">
+            Book Consultation
           </button>
         </div>
       </section>

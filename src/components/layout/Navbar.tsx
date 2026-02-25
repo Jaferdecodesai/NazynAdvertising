@@ -69,15 +69,12 @@ export function Navbar() {
                 GET STARTED
             </button>
         </div>
-
-        {/* Mobile Menu Toggle */}
+        {/* Mobile Toggle */}
         <button
-          className="md:hidden text-white"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          className="md:hidden text-white p-2"
         >
-          <span className="material-symbols-outlined text-3xl">
-            {isMobileMenuOpen ? 'close' : 'menu'}
-          </span>
+          {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
       </div>
 
@@ -90,7 +87,7 @@ export function Navbar() {
             exit={{ opacity: 0, height: 0 }}
             className="md:hidden bg-midnight-blue-950/95 backdrop-blur-xl border-t border-white/10 overflow-hidden"
           >
-            <div className="flex flex-col p-6 gap-4">
+            <div className="flex flex-col p-6 gap-2">
               {navLinks.map((link) => (
                 <Link
                   key={link.name}

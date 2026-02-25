@@ -28,7 +28,7 @@ export function Careers() {
             <span className="inline-block py-2 px-4 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-sm font-bold uppercase tracking-widest text-white mb-6">
               Join Our Team
             </span>
-            <h1 className="text-5xl md:text-7xl font-black text-white mb-8 leading-tight">
+            <h1 className="text-3xl md:text-5xl font-black text-white mb-8 leading-tight">
               Build Your Career<br />at <span className="font-black tracking-tight text-indigo-600">NAZYN</span>
             </h1>
             <p className="text-xl text-white/80 font-light max-w-2xl mx-auto leading-relaxed">

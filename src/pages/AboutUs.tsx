@@ -28,7 +28,7 @@ export function AboutUs() {
             </span>
             The NAZYN Standard
           </div>
-          <h1 className="text-5xl lg:text-7xl font-black text-white leading-[1.1] tracking-tight mb-8 max-w-4xl mx-auto">
+          <h1 className="text-3xl lg:text-5xl font-black text-white leading-[1.1] tracking-tight mb-8 max-w-4xl mx-auto">
             Engineered for <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#a587de] to-[#b079b9]">Procurement Efficiency.</span>
           </h1>
           <p className="text-lg lg:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed mb-12">
